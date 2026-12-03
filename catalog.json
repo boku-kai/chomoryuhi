@@ -1,0 +1,25 @@
+{
+ "id": "w021",
+ "title": "張猛龍碑",
+ "yomi": "ちょうもうりゅうひ",
+ "aliases": [],
+ "writer": "",
+ "writerYomi": "",
+ "script": "楷書",
+ "era": "北魏",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "張猛龍碑 (碑陽)",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000116_%E5%8C%97%E9%AD%8F%E9%AD%AF%E9%83%A1%E5%A4%AA%E5%AE%88%E5%BC%B5%E7%8C%9B%E9%BE%8D%E7%A2%91%E7%A2%91%E9%99%BD_%E8%BB%B8.pdf",
+   "images": "3 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
